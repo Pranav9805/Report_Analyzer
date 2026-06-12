@@ -1,0 +1,31 @@
+{
+  "files": {
+    "1ec36f81a86a594c07b725ed6e9c7c7f": {
+      "filename": "The_Merck_Manual_of_Diagnosis_and_Therapy_2011_-_19th_Edn........txt",
+      "category": "medical_reference",
+      "chunks": 32422,
+      "pages_approx": 6512,
+      "added_at": "2026-03-02T17:51:15.442069",
+      "file_size_kb": 12752.4
+    },
+    "0e974f7faca914a92141cfb7069442e7": {
+      "filename": "Updated_sixteenth_adult_list_en.txt",
+      "category": "medical_reference",
+      "chunks": 220,
+      "pages_approx": 46,
+      "added_at": "2026-03-02T17:51:35.315216",
+      "file_size_kb": 99.6
+    },
+    "83810bb41948ad43217caa4448c7dd84": {
+      "filename": "c46528ba033a8197e32c40887c398198.txt",
+      "category": "medical_reference",
+      "chunks": 41870,
+      "pages_approx": 8472,
+      "added_at": "2026-03-02T18:26:35.137482",
+      "file_size_kb": 16548.5
+    }
+  },
+  "total_chunks": 74512,
+  "created_at": "2026-03-02T17:51:15.442069",
+  "updated_at": "2026-03-02T18:26:35.137482"
+}
